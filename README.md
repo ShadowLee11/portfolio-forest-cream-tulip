@@ -10,9 +10,9 @@ Same upgraded design in every color-grade edition; this repo defaults to the For
 
 ## Screenshots
 
-| Desktop — 1440×900 | Mobile — 390×844 |
-| --- | --- |
-| ![Desktop](docs/screenshots/desktop.png) | ![Mobile](docs/screenshots/mobile.png) |
+![Desktop — 1440×900](docs/screenshots/desktop.png)
+
+![Mobile — 390×844](docs/screenshots/mobile.png)
 
 ## Highlights
 
